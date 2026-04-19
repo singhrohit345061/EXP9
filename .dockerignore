@@ -1,0 +1,7 @@
+node_modules
+build
+.git
+.github
+terraform
+npm-debug.log
+.DS_Store
